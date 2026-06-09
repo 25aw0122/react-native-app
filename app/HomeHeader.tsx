@@ -1,11 +1,11 @@
-import React from "react";
-import { View, Text, Image, StyleSheet, TouchableOpacity } from "react-native";
-import { SafeAreaView } from "react-native-safe-area-context";
-import { Bell, UserRound } from "lucide-react-native";
+import React from "react";//3段全部材料の読み込み
+import { View, Text, Image, StyleSheet, TouchableOpacity } from "react-native";//viewは箱。Textは文字。Imageは画像。StyleSheet は見た目を書くもの。TouchableOpacity は押せるボタン。
+import { Bell, UserRound } from "lucide-react-native";//Bell と UserRound はアイコンです。
 
-export function HomeHeader() {
+
+export function HomeHeader() { //exportをつければ他のファイルで使える。
   return (
-    <SafeAreaView edges={["top"]} style={styles.safeArea}>
+    <View style={styles.safeArea}> 
       <View style={styles.header}>
         <View style={styles.left}>
           <Image
@@ -32,7 +32,7 @@ export function HomeHeader() {
           </TouchableOpacity>
         </View>
       </View>
-    </SafeAreaView>
+    </View>
   );
 }
 
@@ -41,7 +41,8 @@ const styles = StyleSheet.create({
     backgroundColor: "#fff",
   },
   header: {
-    height: 52,
+    
+    height: 64,
     paddingHorizontal: 16,
     backgroundColor: "#fff",
     flexDirection: "row",
@@ -54,9 +55,9 @@ const styles = StyleSheet.create({
     gap: 12,
   },
   avatar: {
-    width: 36,
-    height: 36,
-    borderRadius: 18,
+    width: 32,
+    height: 32,
+    borderRadius: 16,
     backgroundColor: "#ddd",
   },
   name: {
