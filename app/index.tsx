@@ -1,6 +1,6 @@
 import { Modal, View, Text, StyleSheet, TouchableOpacity } from "react-native";
 import { VideoOff, ChevronDown } from "lucide-react-native";
-import { HomeHeader } from "./HomeHeader";//HomeHeaderファイルの内容を読み込んでいる。
+import  HomeHeader  from "./HomeHeader";//HomeHeaderファイルの内容を読み込んでいる。
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useState, useRef } from "react";
 
@@ -88,6 +88,7 @@ export default function HomeScreen() {
             </TouchableOpacity>
           </View>
         </Modal>
+        
 
         <Modal transparent visible={isTimeModalOpen} animationType="fade">
           <View style={styles.searchOverlay}>
@@ -110,6 +111,7 @@ export default function HomeScreen() {
           </View>
         </Modal>
 
+        
         <Modal transparent visible={matchedUser !== null} animationType="fade">
           <View style={styles.searchOverlay}>
 

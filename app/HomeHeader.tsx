@@ -3,7 +3,7 @@ import { View, Text, Image, StyleSheet, TouchableOpacity } from "react-native";/
 import { Bell, UserRound } from "lucide-react-native";//Bell と UserRound はアイコンです。
 
 
-export function HomeHeader() { //exportをつければ他のファイルで使える。
+export default function HomeHeader() { //exportをつければ他のファイルで使える。
   return (
     <View style={styles.safeArea}> 
       <View style={styles.header}>
